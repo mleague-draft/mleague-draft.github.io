@@ -16,7 +16,7 @@
 | `scripts/update.py` | 公式APIから取得して `docs/data.json` を作る(標準ライブラリのみ) |
 | `docs/index.html` | 表示ページ(順位表・推移グラフ・選手ランキング) |
 | `docs/data.json` | 集計結果と日ごとの推移(自動生成) |
-| `.github/workflows/update.yml` | 毎日 22:47〜7:47 JST に6回自動更新 |
+| `.github/workflows/update.yml` | 成績更新の処理。cron-job.org から毎晩起動(GitHubの定時実行は予備) |
 
 ## 初期設定(1回だけ)
 
@@ -26,6 +26,18 @@
 4. Settings → Actions → General → Workflow permissions を「Read and write permissions」にして Save
 5. Actions タブ → 「成績更新」→ Run workflow で1回動かして確認
 6. 数分後 `https://<ユーザー名>.github.io/<リポジトリ名>/` が表示されたら、そのURLをオーナーに共有
+
+## 自動更新のタイミング
+
+GitHubの無料の定時実行(schedule)は混雑時に後回し・取りやめになり、夜の回がほぼ動かなかった(2026-11時点で1日1〜2回、朝と昼のみ)。
+そのため外部の無料サービス **cron-job.org** から GitHub API の workflow_dispatch を叩いて起動している(2026-12-01設定)。
+
+- 起動時刻(JST): 22:15 / 22:45 / 23:15 / 23:45 / 0:15 / 0:45 / 1:15 / 1:45 / 7:15 / 7:45
+- 送り先: `POST https://api.github.com/repos/mleague-draft/mleague-draft.github.io/actions/workflows/update.yml/dispatches`
+  本文 `{"ref":"main"}`、ヘッダー `Authorization: Bearer <トークン>` / `Accept: application/vnd.github+json` / `X-GitHub-Api-Version: 2022-11-28`
+- トークン: GitHubの fine-grained token `mleague-cron`(Resource owner: mleague-draft、対象リポジトリはこれだけ、権限は Actions: Read and write のみ)。**有効期限 2027-03-01**
+- 期限切れ・失敗時は cron-job.org から通知メールが来る。トークンを作り直して cron-job.org のヘッダーを貼り替える
+- `update.yml` の schedule は予備としてそのまま残している(重複して動いても、成績に変化がなければコミットしない)
 
 ## 指名選手の登録・変更
 

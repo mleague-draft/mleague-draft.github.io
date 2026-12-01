@@ -4,6 +4,7 @@ on:
   schedule:
     # 毎日 22:47 / 23:47 / 0:47 / 1:47 / 3:47 / 7:47 JST(UTCで指定)
     # GitHubの定時実行は混雑で遅れるため、ちょうどの時刻を避けて複数回動かす。成績に変化がなければコミットしない
+    # ※夜の回はほぼ動かないため、主な起動は cron-job.org からの workflow_dispatch(README「自動更新のタイミング」)。ここは予備
     - cron: "47 13,14,15,16,18,22 * * *"
   workflow_dispatch:       # Actions画面から手動実行
   push:
