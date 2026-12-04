@@ -15,7 +15,7 @@
   },
   {
    "name": "吉國",
-   "total": 376.3,
+   "total": 339.0,
    "players": [
     "渡辺 太",
     "岡田 紗佳",
@@ -37,11 +37,11 @@
   },
   {
    "name": "杉江",
-   "total": 247.5,
+   "total": 187.1,
    "players": [
     "瀬戸熊 直樹",
-    "三浦 智博",
     "滝沢 和典",
+    "三浦 智博",
     "瑞原 明奈"
    ],
    "rank": 4
@@ -59,7 +59,7 @@
   },
   {
    "name": "盛輔",
-   "total": -16.5,
+   "total": 69.7,
    "players": [
     "醍醐 大",
     "伊達 朱里紗",
@@ -70,7 +70,7 @@
   },
   {
    "name": "渡邊",
-   "total": -159.1,
+   "total": -85.1,
    "players": [
     "尻無濱 航",
     "仲林 圭",
@@ -81,7 +81,7 @@
   },
   {
    "name": "金城",
-   "total": -259.2,
+   "total": -283.6,
    "players": [
     "浅見 真紀",
     "多井 隆晴",
@@ -182,19 +182,6 @@
    ]
   },
   {
-   "name": "岡田 紗佳",
-   "team": "KADOKAWAサクラナイツ",
-   "team_id": "T008",
-   "games": 16,
-   "points": 274.6,
-   "avg_rank": 2.12,
-   "top": 9,
-   "last": 5,
-   "owners": [
-    "吉國"
-   ]
-  },
-  {
    "name": "勝又 健志",
    "team": "EX風林火山",
    "team_id": "T002",
@@ -205,6 +192,19 @@
    "last": 2,
    "owners": [
     "宏樹"
+   ]
+  },
+  {
+   "name": "岡田 紗佳",
+   "team": "KADOKAWAサクラナイツ",
+   "team_id": "T008",
+   "games": 17,
+   "points": 212.8,
+   "avg_rank": 2.24,
+   "top": 9,
+   "last": 6,
+   "owners": [
+    "吉國"
    ]
   },
   {
@@ -234,6 +234,19 @@
    ]
   },
   {
+   "name": "仲林 圭",
+   "team": "U-NEXT Pirates",
+   "team_id": "T007",
+   "games": 19,
+   "points": 138.3,
+   "avg_rank": 2.26,
+   "top": 6,
+   "last": 4,
+   "owners": [
+    "渡邊"
+   ]
+  },
+  {
    "name": "松本 吉弘",
    "team": "渋谷ABEMAS",
    "team_id": "T004",
@@ -257,19 +270,6 @@
    "last": 4,
    "owners": [
     "蓮池"
-   ]
-  },
-  {
-   "name": "仲林 圭",
-   "team": "U-NEXT Pirates",
-   "team_id": "T007",
-   "games": 18,
-   "points": 64.3,
-   "avg_rank": 2.33,
-   "top": 5,
-   "last": 4,
-   "owners": [
-    "渡邊"
    ]
   },
   {
@@ -347,38 +347,12 @@
    "owners": []
   },
   {
-   "name": "三浦 智博",
-   "team": "EARTH JETS",
-   "team_id": "T011",
-   "games": 14,
-   "points": -21.9,
-   "avg_rank": 2.5,
-   "top": 3,
-   "last": 3,
-   "owners": [
-    "杉江"
-   ]
-  },
-  {
-   "name": "多井 隆晴",
-   "team": "渋谷ABEMAS",
-   "team_id": "T004",
-   "games": 19,
-   "points": -25.5,
-   "avg_rank": 2.63,
-   "top": 5,
-   "last": 5,
-   "owners": [
-    "金城"
-   ]
-  },
-  {
    "name": "伊達 朱里紗",
    "team": "KONAMI 麻雀格闘倶楽部",
    "team_id": "T003",
-   "games": 16,
-   "points": -32.4,
-   "avg_rank": 2.56,
+   "games": 17,
+   "points": -14.3,
+   "avg_rank": 2.53,
    "top": 4,
    "last": 6,
    "owners": [
@@ -409,6 +383,19 @@
    "last": 6,
    "owners": [
     "宮下"
+   ]
+  },
+  {
+   "name": "多井 隆晴",
+   "team": "渋谷ABEMAS",
+   "team_id": "T004",
+   "games": 20,
+   "points": -49.9,
+   "avg_rank": 2.65,
+   "top": 5,
+   "last": 5,
+   "owners": [
+    "金城"
    ]
   },
   {
@@ -464,6 +451,32 @@
    ]
   },
   {
+   "name": "三浦 智博",
+   "team": "EARTH JETS",
+   "team_id": "T011",
+   "games": 15,
+   "points": -82.3,
+   "avg_rank": 2.6,
+   "top": 3,
+   "last": 4,
+   "owners": [
+    "杉江"
+   ]
+  },
+  {
+   "name": "内川 幸太郎",
+   "team": "EX風林火山",
+   "team_id": "T002",
+   "games": 18,
+   "points": -150.3,
+   "avg_rank": 2.67,
+   "top": 3,
+   "last": 6,
+   "owners": [
+    "盛輔"
+   ]
+  },
+  {
    "name": "竹内 元太",
    "team": "セガサミーフェニックス",
    "team_id": "T005",
@@ -516,19 +529,6 @@
    ]
   },
   {
-   "name": "内川 幸太郎",
-   "team": "EX風林火山",
-   "team_id": "T002",
-   "games": 17,
-   "points": -218.4,
-   "avg_rank": 2.76,
-   "top": 2,
-   "last": 6,
-   "owners": [
-    "盛輔"
-   ]
-  },
-  {
    "name": "白鳥 翔",
    "team": "渋谷ABEMAS",
    "team_id": "T004",
@@ -539,6 +539,19 @@
    "last": 6,
    "owners": [
     "渡邊"
+   ]
+  },
+  {
+   "name": "下石 戟",
+   "team": "BEAST X",
+   "team_id": "T010",
+   "games": 19,
+   "points": -242.2,
+   "avg_rank": 2.84,
+   "top": 3,
+   "last": 8,
+   "owners": [
+    "吉國"
    ]
   },
   {
@@ -563,19 +576,6 @@
    "last": 7,
    "owners": [
     "松井"
-   ]
-  },
-  {
-   "name": "下石 戟",
-   "team": "BEAST X",
-   "team_id": "T010",
-   "games": 18,
-   "points": -266.7,
-   "avg_rank": 2.89,
-   "top": 3,
-   "last": 8,
-   "owners": [
-    "吉國"
    ]
   },
   {
@@ -608,9 +608,9 @@
    "name": "萩原 聖人",
    "team": "TEAM RAIDEN / 雷電",
    "team_id": "T006",
-   "games": 16,
-   "points": -554.7,
-   "avg_rank": 3.38,
+   "games": 17,
+   "points": -592.8,
+   "avg_rank": 3.35,
    "top": 0,
    "last": 10,
    "owners": []
@@ -1261,6 +1261,21 @@
     "金城": -259.2,
     "松井": -521.4
    }
+  },
+  {
+   "date": "2026-12-04",
+   "games": 728,
+   "totals": {
+    "蓮池": 732.3,
+    "吉國": 339.0,
+    "宏樹": 300.7,
+    "杉江": 187.1,
+    "宮下": 81.1,
+    "盛輔": 69.7,
+    "渡邊": -85.1,
+    "金城": -283.6,
+    "松井": -521.4
+   }
   }
  ],
  "settlement": {
@@ -1409,10 +1424,10 @@
    {
     "date": "",
     "label": "最下位（暫定）",
-    "detail": "萩原 聖人 -554.7",
+    "detail": "萩原 聖人 -592.8",
     "effects": {}
    }
   ]
  },
- "updated_at": "2026-12-04 00:00"
+ "updated_at": "2026-12-04 22:00"
 }
