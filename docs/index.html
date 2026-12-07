@@ -238,7 +238,7 @@ function render() {
     // 1試合に4チームが出るので、1チームあたり = 試合数 × 4 ÷ チーム数(切り上げ)
     const perTeam = (n) => Math.ceil(n * sc.seats / sc.teams);
     $("remain").innerHTML = sc.remaining > 0
-      ? `1チーム残り ${perTeam(sc.remaining)}試合<small>全${perTeam(sc.total)}試合・最終日 ${+m}/${+d}</small>`
+      ? `残り ${perTeam(sc.remaining)}試合<small>全${perTeam(sc.total)}試合・最終日 ${+m}/${+d}</small>`
       : "レギュラーシーズン終了";
     $("remain").hidden = false;
   }
