@@ -22,6 +22,7 @@ DATA_PATH = ROOT / "docs" / "data.json"
 # 公式サイトは2026-11-01からJS描画になり、HTMLには0しか入っていない。
 # 画面が読んでいるこのAPIを直接使う(/stats ページの live-pages.js と同じURL)。
 STATS_API = "https://m-league.jp/api/mleague/data?kind=stats"
+GAMES_API = "https://m-league.jp/api/mleague/data?kind=games"  # 日程(残り試合数の表示用)
 JST = timezone(timedelta(hours=9))
 
 
@@ -228,6 +229,23 @@ def settle(owners, players, events, final):
     }
 
 
+def load_schedule(season_id):
+    """レギュラーシーズンの全試合数・消化数。取れなければ None(残り試合数の表示だけなので集計は止めない)"""
+    try:
+        doc = json.loads(fetch(GAMES_API))
+        if (doc.get("season") or {}).get("id") != season_id:
+            raise ValueError(f"日程APIのシーズンが {(doc.get('season') or {}).get('id')} です")
+        games = [g for g in doc.get("games", []) if str(g.get("id", "")).startswith(season_id + "_")]
+        if not games:
+            raise ValueError("日程が空です")
+    except Exception as e:  # noqa: BLE001
+        print(f"注意: 日程を取得できませんでした ({e})。残り試合数は前回の値のままにします", file=sys.stderr)
+        return None
+    done = sum(1 for g in games if g.get("complete"))
+    return {"total": len(games), "done": done, "remaining": len(games) - done,
+            "last_date": max(g["date"] for g in games)[:10]}
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--file", help="公式APIの代わりに読み込むJSONファイル")
@@ -241,6 +259,9 @@ def main():
 
     old = json.loads(DATA_PATH.read_text(encoding="utf-8")) if DATA_PATH.exists() else {}
     same_season = old.get("season_label") == picks["season_label"]
+    schedule = None if args.file else load_schedule(picks["stats_season"])
+    if schedule is None and same_season:
+        schedule = old.get("schedule")
     history = old.get("history", []) if same_season else []
 
     now = datetime.now(JST)
@@ -269,6 +290,7 @@ def main():
         "players": players,
         "history": history,
         "settlement": settlement,
+        "schedule": schedule,
     }
     # 成績に変化がなければファイルを書き換えない(無駄なコミットを防ぐ)
     if {k: old.get(k) for k in data} == data:

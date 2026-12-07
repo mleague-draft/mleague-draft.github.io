@@ -1429,5 +1429,11 @@
    }
   ]
  },
- "updated_at": "2026-12-05 00:15"
+ "schedule": {
+  "total": 300,
+  "done": 184,
+  "remaining": 116,
+  "last_date": "2027-03-02"
+ },
+ "updated_at": "2026-12-07 13:56"
 }

@@ -44,7 +44,9 @@ body {
   font-variant-numeric: tabular-nums;
 }
 main { max-width: 760px; margin: 0 auto; padding: 20px 14px 48px; }
-header h1 { font-size: 22px; margin: 0; letter-spacing: .02em; }
+header h1 { font-size: 22px; margin: 0; letter-spacing: .02em; display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; }
+.remain { font-size: 13px; font-weight: 600; letter-spacing: 0; padding: 2px 10px; border-radius: 999px; background: var(--accent-soft); color: var(--text); white-space: nowrap; }
+.remain small { font-weight: 400; color: var(--text-2); margin-left: 4px; font-size: 12px; }
 header p { margin: 2px 0 0; color: var(--muted); font-size: 13px; }
 section { margin-top: 26px; }
 h2 { font-size: 15px; margin: 0 0 10px; color: var(--text-2); font-weight: 600; }
@@ -146,7 +148,7 @@ footer a { color: inherit; }
 <body>
 <main>
   <header>
-    <h1 id="title">Mリーグ ドラフト</h1>
+    <h1><span id="title">Mリーグ ドラフト</span><span class="remain" id="remain" hidden></span></h1>
     <p id="updated">読み込み中…</p>
   </header>
 
@@ -230,6 +232,14 @@ function render() {
   document.title = DATA.title;
   $("title").textContent = DATA.title;
   $("updated").textContent = `最終更新 ${DATA.updated_at}（JST）`;
+  const sc = DATA.schedule;
+  if (sc) {
+    const [, m, d] = sc.last_date.split("-");
+    $("remain").innerHTML = sc.remaining > 0
+      ? `レギュラー残り ${sc.remaining}試合<small>${sc.done}/${sc.total}・最終日 ${+m}/${+d}</small>`
+      : "レギュラーシーズン終了";
+    $("remain").hidden = false;
+  }
   renderStandings();
   renderSettlement();
   renderChart();
