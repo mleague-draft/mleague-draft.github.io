@@ -4,7 +4,7 @@
  "owners": [
   {
    "name": "蓮池",
-   "total": 829.7,
+   "total": 755.4,
    "players": [
     "本田 朋広",
     "堀 慎吾",
@@ -26,7 +26,7 @@
   },
   {
    "name": "吉國",
-   "total": 339.0,
+   "total": 401.7,
    "players": [
     "渡辺 太",
     "岡田 紗佳",
@@ -37,7 +37,7 @@
   },
   {
    "name": "杉江",
-   "total": 109.9,
+   "total": 121.5,
    "players": [
     "瀬戸熊 直樹",
     "三浦 智博",
@@ -107,9 +107,9 @@
    "name": "瀬戸熊 直樹",
    "team": "TEAM RAIDEN / 雷電",
    "team_id": "T006",
-   "games": 19,
-   "points": 487.1,
-   "avg_rank": 1.89,
+   "games": 20,
+   "points": 498.7,
+   "avg_rank": 1.9,
    "top": 9,
    "last": 0,
    "owners": [
@@ -221,19 +221,6 @@
    ]
   },
   {
-   "name": "堀 慎吾",
-   "team": "KADOKAWAサクラナイツ",
-   "team_id": "T008",
-   "games": 20,
-   "points": 184.2,
-   "avg_rank": 2.35,
-   "top": 9,
-   "last": 7,
-   "owners": [
-    "蓮池"
-   ]
-  },
-  {
    "name": "仲林 圭",
    "team": "U-NEXT Pirates",
    "team_id": "T007",
@@ -244,6 +231,32 @@
    "last": 4,
    "owners": [
     "渡邊"
+   ]
+  },
+  {
+   "name": "堀 慎吾",
+   "team": "KADOKAWAサクラナイツ",
+   "team_id": "T008",
+   "games": 21,
+   "points": 133.4,
+   "avg_rank": 2.43,
+   "top": 9,
+   "last": 8,
+   "owners": [
+    "蓮池"
+   ]
+  },
+  {
+   "name": "鈴木 たろう",
+   "team": "赤坂ドリブンズ",
+   "team_id": "T001",
+   "games": 18,
+   "points": 110.0,
+   "avg_rank": 2.44,
+   "top": 6,
+   "last": 4,
+   "owners": [
+    "吉國"
    ]
   },
   {
@@ -271,32 +284,6 @@
    "owners": []
   },
   {
-   "name": "東城 りお",
-   "team": "BEAST X",
-   "team_id": "T010",
-   "games": 19,
-   "points": 64.5,
-   "avg_rank": 2.53,
-   "top": 4,
-   "last": 4,
-   "owners": [
-    "蓮池"
-   ]
-  },
-  {
-   "name": "鈴木 たろう",
-   "team": "赤坂ドリブンズ",
-   "team_id": "T001",
-   "games": 17,
-   "points": 47.3,
-   "avg_rank": 2.53,
-   "top": 5,
-   "last": 4,
-   "owners": [
-    "吉國"
-   ]
-  },
-  {
    "name": "浅見 真紀",
    "team": "赤坂ドリブンズ",
    "team_id": "T001",
@@ -307,6 +294,19 @@
    "last": 3,
    "owners": [
     "金城"
+   ]
+  },
+  {
+   "name": "東城 りお",
+   "team": "BEAST X",
+   "team_id": "T010",
+   "games": 20,
+   "points": 41.0,
+   "avg_rank": 2.55,
+   "top": 4,
+   "last": 4,
+   "owners": [
+    "蓮池"
    ]
   },
   {
@@ -1279,12 +1279,12 @@
   },
   {
    "date": "2026-12-07",
-   "games": 748,
+   "games": 752,
    "totals": {
-    "蓮池": 829.7,
+    "蓮池": 755.4,
     "宏樹": 408.9,
-    "吉國": 339.0,
-    "杉江": 109.9,
+    "吉國": 401.7,
+    "杉江": 121.5,
     "盛輔": 46.2,
     "宮下": -80.4,
     "渡邊": -108.7,
@@ -1423,7 +1423,7 @@
    {
     "date": "",
     "label": "MVP（暫定）",
-    "detail": "瀬戸熊 直樹 +487.1",
+    "detail": "瀬戸熊 直樹 +498.7",
     "effects": {
      "蓮池": -1000,
      "宏樹": -1000,
@@ -1452,5 +1452,5 @@
   "seats": 4,
   "last_date": "2027-03-02"
  },
- "updated_at": "2026-12-07 22:45"
+ "updated_at": "2026-12-07 23:45"
 }
