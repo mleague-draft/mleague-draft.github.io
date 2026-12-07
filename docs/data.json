@@ -1433,7 +1433,9 @@
   "total": 300,
   "done": 184,
   "remaining": 116,
+  "teams": 10,
+  "seats": 4,
   "last_date": "2027-03-02"
  },
- "updated_at": "2026-12-07 13:56"
+ "updated_at": "2026-12-07 14:00"
 }

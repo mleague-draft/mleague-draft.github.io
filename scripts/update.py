@@ -242,7 +242,10 @@ def load_schedule(season_id):
         print(f"注意: 日程を取得できませんでした ({e})。残り試合数は前回の値のままにします", file=sys.stderr)
         return None
     done = sum(1 for g in games if g.get("complete"))
+    teams = {p["teamId"] for g in games for p in g.get("players", []) if p.get("teamId")}
+    seats = max(len(g.get("players", [])) for g in games)  # 1試合に出るチーム数(4)
     return {"total": len(games), "done": done, "remaining": len(games) - done,
+            "teams": len(teams), "seats": seats,
             "last_date": max(g["date"] for g in games)[:10]}
 
 
