@@ -4,7 +4,7 @@
  "owners": [
   {
    "name": "蓮池",
-   "total": 755.4,
+   "total": 805.0,
    "players": [
     "本田 朋広",
     "堀 慎吾",
@@ -37,7 +37,7 @@
   },
   {
    "name": "杉江",
-   "total": 121.5,
+   "total": 112.1,
    "players": [
     "瀬戸熊 直樹",
     "三浦 智博",
@@ -92,7 +92,7 @@
   },
   {
    "name": "松井",
-   "total": -452.1,
+   "total": -492.3,
    "players": [
     "佐々木 寿人",
     "逢川 恵夢",
@@ -221,6 +221,19 @@
    ]
   },
   {
+   "name": "堀 慎吾",
+   "team": "KADOKAWAサクラナイツ",
+   "team_id": "T008",
+   "games": 22,
+   "points": 183.0,
+   "avg_rank": 2.36,
+   "top": 10,
+   "last": 8,
+   "owners": [
+    "蓮池"
+   ]
+  },
+  {
    "name": "岡田 紗佳",
    "team": "KADOKAWAサクラナイツ",
    "team_id": "T008",
@@ -231,19 +244,6 @@
    "last": 7,
    "owners": [
     "吉國"
-   ]
-  },
-  {
-   "name": "堀 慎吾",
-   "team": "KADOKAWAサクラナイツ",
-   "team_id": "T008",
-   "games": 21,
-   "points": 133.4,
-   "avg_rank": 2.43,
-   "top": 9,
-   "last": 8,
-   "owners": [
-    "蓮池"
    ]
   },
   {
@@ -402,9 +402,9 @@
    "name": "三浦 智博",
    "team": "EARTH JETS",
    "team_id": "T011",
-   "games": 15,
-   "points": -82.3,
-   "avg_rank": 2.6,
+   "games": 16,
+   "points": -75.9,
+   "avg_rank": 2.56,
    "top": 3,
    "last": 4,
    "owners": [
@@ -490,19 +490,6 @@
    ]
   },
   {
-   "name": "瑞原 明奈",
-   "team": "U-NEXT Pirates",
-   "team_id": "T007",
-   "games": 16,
-   "points": -180.6,
-   "avg_rank": 2.69,
-   "top": 0,
-   "last": 2,
-   "owners": [
-    "杉江"
-   ]
-  },
-  {
    "name": "石井 一馬",
    "team": "EARTH JETS",
    "team_id": "T011",
@@ -513,6 +500,19 @@
    "last": 7,
    "owners": [
     "松井"
+   ]
+  },
+  {
+   "name": "瑞原 明奈",
+   "team": "U-NEXT Pirates",
+   "team_id": "T007",
+   "games": 17,
+   "points": -196.4,
+   "avg_rank": 2.71,
+   "top": 0,
+   "last": 2,
+   "owners": [
+    "杉江"
    ]
   },
   {
@@ -579,19 +579,6 @@
    ]
   },
   {
-   "name": "永井 孝典",
-   "team": "EX風林火山",
-   "team_id": "T002",
-   "games": 18,
-   "points": -277.9,
-   "avg_rank": 2.89,
-   "top": 2,
-   "last": 6,
-   "owners": [
-    "松井"
-   ]
-  },
-  {
    "name": "日向 藍子",
    "team": "渋谷ABEMAS",
    "team_id": "T004",
@@ -602,6 +589,19 @@
    "last": 5,
    "owners": [
     "渡邊"
+   ]
+  },
+  {
+   "name": "永井 孝典",
+   "team": "EX風林火山",
+   "team_id": "T002",
+   "games": 19,
+   "points": -318.1,
+   "avg_rank": 2.95,
+   "top": 2,
+   "last": 7,
+   "owners": [
+    "松井"
    ]
   },
   {
@@ -1294,17 +1294,17 @@
   },
   {
    "date": "2026-12-08",
-   "games": 760,
+   "games": 764,
    "totals": {
-    "蓮池": 755.4,
+    "蓮池": 805.0,
     "宏樹": 387.1,
     "吉國": 370.5,
-    "杉江": 121.5,
+    "杉江": 112.1,
     "盛輔": 110.6,
     "渡邊": -43.9,
     "宮下": -80.4,
     "金城": -363.2,
-    "松井": -452.1
+    "松井": -492.3
    }
   }
  ],
@@ -1467,5 +1467,5 @@
   "seats": 4,
   "last_date": "2027-03-02"
  },
- "updated_at": "2026-12-08 22:00"
+ "updated_at": "2026-12-08 22:45"
 }
