@@ -1491,11 +1491,11 @@
  },
  "schedule": {
   "total": 300,
-  "done": 199,
-  "remaining": 101,
+  "done": 200,
+  "remaining": 100,
   "teams": 10,
   "seats": 4,
   "last_date": "2027-03-02"
  },
- "updated_at": "2026-12-11 22:45"
+ "updated_at": "2026-12-11 23:00"
 }
