@@ -4,7 +4,7 @@
  "owners": [
   {
    "name": "蓮池",
-   "total": 927.6,
+   "total": 987.9,
    "players": [
     "本田 朋広",
     "堀 慎吾",
@@ -26,7 +26,7 @@
   },
   {
    "name": "宏樹",
-   "total": 406.2,
+   "total": 356.7,
    "players": [
     "HIRO 柴田",
     "勝又 健志",
@@ -48,7 +48,7 @@
   },
   {
    "name": "盛輔",
-   "total": 31.6,
+   "total": 20.8,
    "players": [
     "醍醐 大",
     "朝倉 康心",
@@ -117,19 +117,6 @@
    ]
   },
   {
-   "name": "HIRO 柴田",
-   "team": "EARTH JETS",
-   "team_id": "T011",
-   "games": 26,
-   "points": 468.1,
-   "avg_rank": 2.04,
-   "top": 11,
-   "last": 2,
-   "owners": [
-    "宏樹"
-   ]
-  },
-  {
    "name": "渡辺 太",
    "team": "赤坂ドリブンズ",
    "team_id": "T001",
@@ -153,6 +140,19 @@
    "last": 1,
    "owners": [
     "杉江"
+   ]
+  },
+  {
+   "name": "HIRO 柴田",
+   "team": "EARTH JETS",
+   "team_id": "T011",
+   "games": 27,
+   "points": 418.6,
+   "avg_rank": 2.11,
+   "top": 11,
+   "last": 3,
+   "owners": [
+    "宏樹"
    ]
   },
   {
@@ -185,9 +185,9 @@
    "name": "醍醐 大",
    "team": "セガサミーフェニックス",
    "team_id": "T005",
-   "games": 24,
-   "points": 262.1,
-   "avg_rank": 2.21,
+   "games": 25,
+   "points": 241.5,
+   "avg_rank": 2.24,
    "top": 7,
    "last": 3,
    "owners": [
@@ -218,6 +218,19 @@
    "last": 4,
    "owners": [
     "宮下"
+   ]
+  },
+  {
+   "name": "鈴木 大介",
+   "team": "BEAST X",
+   "team_id": "T010",
+   "games": 21,
+   "points": 160.2,
+   "avg_rank": 2.38,
+   "top": 6,
+   "last": 4,
+   "owners": [
+    "蓮池"
    ]
   },
   {
@@ -257,19 +270,6 @@
    "last": 4,
    "owners": [
     "吉國"
-   ]
-  },
-  {
-   "name": "鈴木 大介",
-   "team": "BEAST X",
-   "team_id": "T010",
-   "games": 20,
-   "points": 99.9,
-   "avg_rank": 2.45,
-   "top": 5,
-   "last": 4,
-   "owners": [
-    "蓮池"
    ]
   },
   {
@@ -454,9 +454,9 @@
    "name": "内川 幸太郎",
    "team": "EX風林火山",
    "team_id": "T002",
-   "games": 20,
-   "points": -99.6,
-   "avg_rank": 2.6,
+   "games": 21,
+   "points": -89.8,
+   "avg_rank": 2.57,
    "top": 4,
    "last": 6,
    "owners": [
@@ -1351,6 +1351,21 @@
     "金城": -517.2,
     "松井": -606.2
    }
+  },
+  {
+   "date": "2026-12-15",
+   "games": 820,
+   "totals": {
+    "蓮池": 987.9,
+    "吉國": 531.1,
+    "宏樹": 356.7,
+    "杉江": 156.2,
+    "盛輔": 20.8,
+    "宮下": -29.2,
+    "渡邊": -35.8,
+    "金城": -517.2,
+    "松井": -606.2
+   }
   }
  ],
  "settlement": {
@@ -1506,11 +1521,11 @@
  },
  "schedule": {
   "total": 300,
-  "done": 204,
-  "remaining": 96,
+  "done": 207,
+  "remaining": 93,
   "teams": 10,
   "seats": 4,
   "last_date": "2027-03-02"
  },
- "updated_at": "2026-12-14 23:00"
+ "updated_at": "2026-12-15 22:00"
 }
