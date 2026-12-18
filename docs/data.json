@@ -37,7 +37,7 @@
   },
   {
    "name": "杉江",
-   "total": 146.2,
+   "total": 154.0,
    "players": [
     "瀬戸熊 直樹",
     "滝沢 和典",
@@ -70,7 +70,7 @@
   },
   {
    "name": "盛輔",
-   "total": -33.6,
+   "total": -57.1,
    "players": [
     "醍醐 大",
     "朝倉 康心",
@@ -92,11 +92,11 @@
   },
   {
    "name": "金城",
-   "total": -524.5,
+   "total": -508.8,
    "players": [
     "浅見 真紀",
-    "鈴木 優",
     "多井 隆晴",
+    "鈴木 優",
     "阿久津 翔太"
    ],
    "rank": 9
@@ -120,9 +120,9 @@
    "name": "瀬戸熊 直樹",
    "team": "TEAM RAIDEN / 雷電",
    "team_id": "T006",
-   "games": 22,
-   "points": 495.1,
-   "avg_rank": 1.95,
+   "games": 23,
+   "points": 502.9,
+   "avg_rank": 1.96,
    "top": 10,
    "last": 1,
    "owners": [
@@ -373,6 +373,19 @@
    "owners": []
   },
   {
+   "name": "多井 隆晴",
+   "team": "渋谷ABEMAS",
+   "team_id": "T004",
+   "games": 25,
+   "points": -67.2,
+   "avg_rank": 2.64,
+   "top": 6,
+   "last": 6,
+   "owners": [
+    "金城"
+   ]
+  },
+  {
    "name": "滝沢 和典",
    "team": "KONAMI 麻雀格闘倶楽部",
    "team_id": "T003",
@@ -438,19 +451,6 @@
    ]
   },
   {
-   "name": "鈴木 優",
-   "team": "U-NEXT Pirates",
-   "team_id": "T007",
-   "games": 22,
-   "points": -86.9,
-   "avg_rank": 2.5,
-   "top": 2,
-   "last": 6,
-   "owners": [
-    "金城"
-   ]
-  },
-  {
    "name": "三浦 智博",
    "team": "EARTH JETS",
    "team_id": "T011",
@@ -464,29 +464,16 @@
    ]
   },
   {
-   "name": "多井 隆晴",
-   "team": "渋谷ABEMAS",
-   "team_id": "T004",
-   "games": 24,
-   "points": -136.2,
-   "avg_rank": 2.71,
-   "top": 5,
-   "last": 6,
-   "owners": [
-    "金城"
-   ]
-  },
-  {
-   "name": "内川 幸太郎",
-   "team": "EX風林火山",
-   "team_id": "T002",
-   "games": 22,
-   "points": -140.6,
-   "avg_rank": 2.64,
-   "top": 4,
+   "name": "鈴木 優",
+   "team": "U-NEXT Pirates",
+   "team_id": "T007",
+   "games": 23,
+   "points": -140.2,
+   "avg_rank": 2.57,
+   "top": 2,
    "last": 7,
    "owners": [
-    "盛輔"
+    "金城"
    ]
   },
   {
@@ -500,6 +487,19 @@
    "last": 2,
    "owners": [
     "杉江"
+   ]
+  },
+  {
+   "name": "内川 幸太郎",
+   "team": "EX風林火山",
+   "team_id": "T002",
+   "games": 23,
+   "points": -164.1,
+   "avg_rank": 2.65,
+   "top": 4,
+   "last": 7,
+   "owners": [
+    "盛輔"
    ]
   },
   {
@@ -1384,17 +1384,17 @@
   },
   {
    "date": "2026-12-18",
-   "games": 860,
+   "games": 864,
    "totals": {
     "蓮池": 948.9,
     "吉國": 430.4,
     "宏樹": 330.2,
-    "杉江": 146.2,
+    "杉江": 154.0,
     "渡邊": -4.3,
     "宮下": -11.9,
-    "盛輔": -33.6,
+    "盛輔": -57.1,
     "松井": -470.5,
-    "金城": -524.5
+    "金城": -508.8
    }
   }
  ],
@@ -1557,5 +1557,5 @@
   "seats": 4,
   "last_date": "2027-03-02"
  },
- "updated_at": "2026-12-18 23:15"
+ "updated_at": "2026-12-19 00:00"
 }
