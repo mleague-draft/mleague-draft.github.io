@@ -4,7 +4,7 @@
  "owners": [
   {
    "name": "蓮池",
-   "total": 1004.9,
+   "total": 1009.9,
    "players": [
     "本田 朋広",
     "堀 慎吾",
@@ -26,7 +26,7 @@
   },
   {
    "name": "宏樹",
-   "total": 330.2,
+   "total": 289.5,
    "players": [
     "HIRO 柴田",
     "勝又 健志",
@@ -37,7 +37,7 @@
   },
   {
    "name": "杉江",
-   "total": 163.3,
+   "total": 215.0,
    "players": [
     "瀬戸熊 直樹",
     "滝沢 和典",
@@ -237,9 +237,9 @@
    "name": "鈴木 大介",
    "team": "BEAST X",
    "team_id": "T010",
-   "games": 21,
-   "points": 160.2,
-   "avg_rank": 2.38,
+   "games": 22,
+   "points": 165.2,
+   "avg_rank": 2.36,
    "top": 6,
    "last": 4,
    "owners": [
@@ -276,9 +276,9 @@
    "name": "高宮 まり",
    "team": "KONAMI 麻雀格闘倶楽部",
    "team_id": "T003",
-   "games": 17,
-   "points": 98.4,
-   "avg_rank": 2.29,
+   "games": 18,
+   "points": 82.4,
+   "avg_rank": 2.33,
    "top": 4,
    "last": 1,
    "owners": []
@@ -412,16 +412,16 @@
    ]
   },
   {
-   "name": "二階堂 亜樹",
-   "team": "EX風林火山",
-   "team_id": "T002",
-   "games": 19,
-   "points": -75.2,
-   "avg_rank": 2.53,
+   "name": "三浦 智博",
+   "team": "EARTH JETS",
+   "team_id": "T011",
+   "games": 18,
+   "points": -76.6,
+   "avg_rank": 2.56,
    "top": 4,
-   "last": 3,
+   "last": 5,
    "owners": [
-    "宏樹"
+    "杉江"
    ]
   },
   {
@@ -451,16 +451,16 @@
    ]
   },
   {
-   "name": "三浦 智博",
-   "team": "EARTH JETS",
-   "team_id": "T011",
-   "games": 17,
-   "points": -128.3,
-   "avg_rank": 2.65,
-   "top": 3,
-   "last": 5,
+   "name": "二階堂 亜樹",
+   "team": "EX風林火山",
+   "team_id": "T002",
+   "games": 20,
+   "points": -115.9,
+   "avg_rank": 2.6,
+   "top": 4,
+   "last": 4,
    "owners": [
-    "杉江"
+    "宏樹"
    ]
   },
   {
@@ -1399,12 +1399,12 @@
   },
   {
    "date": "2026-12-21",
-   "games": 872,
+   "games": 876,
    "totals": {
-    "蓮池": 1004.9,
+    "蓮池": 1009.9,
     "吉國": 430.4,
-    "宏樹": 330.2,
-    "杉江": 163.3,
+    "宏樹": 289.5,
+    "杉江": 215.0,
     "宮下": 90.7,
     "盛輔": -57.1,
     "渡邊": -80.0,
@@ -1566,11 +1566,11 @@
  },
  "schedule": {
   "total": 300,
-  "done": 219,
-  "remaining": 81,
+  "done": 220,
+  "remaining": 80,
   "teams": 10,
   "seats": 4,
   "last_date": "2027-03-02"
  },
- "updated_at": "2026-12-21 22:00"
+ "updated_at": "2026-12-21 22:45"
 }
