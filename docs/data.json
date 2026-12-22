@@ -4,7 +4,7 @@
  "owners": [
   {
    "name": "蓮池",
-   "total": 1063.6,
+   "total": 1075.5,
    "players": [
     "本田 朋広",
     "堀 慎吾",
@@ -37,11 +37,11 @@
   },
   {
    "name": "杉江",
-   "total": 215.0,
+   "total": 255.9,
    "players": [
     "瀬戸熊 直樹",
-    "滝沢 和典",
     "三浦 智博",
+    "滝沢 和典",
     "瑞原 明奈"
    ],
    "rank": 4
@@ -120,9 +120,9 @@
    "name": "瀬戸熊 直樹",
    "team": "TEAM RAIDEN / 雷電",
    "team_id": "T006",
-   "games": 23,
-   "points": 502.9,
-   "avg_rank": 1.96,
+   "games": 24,
+   "points": 485.4,
+   "avg_rank": 2.0,
    "top": 10,
    "last": 1,
    "owners": [
@@ -224,9 +224,9 @@
    "name": "堀 慎吾",
    "team": "KADOKAWAサクラナイツ",
    "team_id": "T008",
-   "games": 25,
-   "points": 170.6,
-   "avg_rank": 2.4,
+   "games": 26,
+   "points": 182.5,
+   "avg_rank": 2.38,
    "top": 11,
    "last": 9,
    "owners": [
@@ -336,6 +336,19 @@
    ]
   },
   {
+   "name": "三浦 智博",
+   "team": "EARTH JETS",
+   "team_id": "T011",
+   "games": 19,
+   "points": -18.2,
+   "avg_rank": 2.47,
+   "top": 5,
+   "last": 5,
+   "owners": [
+    "杉江"
+   ]
+  },
+  {
    "name": "松本 吉弘",
    "team": "渋谷ABEMAS",
    "team_id": "T004",
@@ -388,17 +401,6 @@
    ]
   },
   {
-   "name": "茅森 早香",
-   "team": "セガサミーフェニックス",
-   "team_id": "T005",
-   "games": 20,
-   "points": -64.8,
-   "avg_rank": 2.6,
-   "top": 4,
-   "last": 5,
-   "owners": []
-  },
-  {
    "name": "多井 隆晴",
    "team": "渋谷ABEMAS",
    "team_id": "T004",
@@ -409,19 +411,6 @@
    "last": 6,
    "owners": [
     "金城"
-   ]
-  },
-  {
-   "name": "三浦 智博",
-   "team": "EARTH JETS",
-   "team_id": "T011",
-   "games": 18,
-   "points": -76.6,
-   "avg_rank": 2.56,
-   "top": 4,
-   "last": 5,
-   "owners": [
-    "杉江"
    ]
   },
   {
@@ -462,6 +451,17 @@
    "owners": [
     "宏樹"
    ]
+  },
+  {
+   "name": "茅森 早香",
+   "team": "セガサミーフェニックス",
+   "team_id": "T005",
+   "games": 21,
+   "points": -117.6,
+   "avg_rank": 2.67,
+   "top": 4,
+   "last": 6,
+   "owners": []
   },
   {
    "name": "瑞原 明奈",
@@ -1414,12 +1414,12 @@
   },
   {
    "date": "2026-12-22",
-   "games": 888,
+   "games": 892,
    "totals": {
-    "蓮池": 1063.6,
+    "蓮池": 1075.5,
     "吉國": 432.4,
     "宏樹": 269.1,
-    "杉江": 215.0,
+    "杉江": 255.9,
     "宮下": 209.8,
     "盛輔": -95.1,
     "渡邊": -132.6,
@@ -1587,5 +1587,5 @@
   "seats": 4,
   "last_date": "2027-03-02"
  },
- "updated_at": "2026-12-22 22:15"
+ "updated_at": "2026-12-22 22:45"
 }
