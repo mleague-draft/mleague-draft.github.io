@@ -15,7 +15,7 @@
   },
   {
    "name": "吉國",
-   "total": 432.4,
+   "total": 489.4,
    "players": [
     "渡辺 太",
     "鈴木 たろう",
@@ -70,7 +70,7 @@
   },
   {
    "name": "渡邊",
-   "total": -124.9,
+   "total": -119.5,
    "players": [
     "尻無濱 航",
     "仲林 圭",
@@ -81,7 +81,7 @@
   },
   {
    "name": "松井",
-   "total": -521.6,
+   "total": -542.6,
    "players": [
     "佐々木 寿人",
     "逢川 恵夢",
@@ -211,9 +211,9 @@
    "name": "仲林 圭",
    "team": "U-NEXT Pirates",
    "team_id": "T007",
-   "games": 24,
-   "points": 192.4,
-   "avg_rank": 2.25,
+   "games": 25,
+   "points": 197.8,
+   "avg_rank": 2.24,
    "top": 9,
    "last": 6,
    "owners": [
@@ -273,17 +273,6 @@
    ]
   },
   {
-   "name": "高宮 まり",
-   "team": "KONAMI 麻雀格闘倶楽部",
-   "team_id": "T003",
-   "games": 18,
-   "points": 82.4,
-   "avg_rank": 2.33,
-   "top": 4,
-   "last": 1,
-   "owners": []
-  },
-  {
    "name": "竹内 元太",
    "team": "セガサミーフェニックス",
    "team_id": "T005",
@@ -321,6 +310,17 @@
    "owners": [
     "吉國"
    ]
+  },
+  {
+   "name": "高宮 まり",
+   "team": "KONAMI 麻雀格闘倶楽部",
+   "team_id": "T003",
+   "games": 19,
+   "points": 41.0,
+   "avg_rank": 2.42,
+   "top": 4,
+   "last": 2,
+   "owners": []
   },
   {
    "name": "逢川 恵夢",
@@ -477,6 +477,19 @@
    ]
   },
   {
+   "name": "下石 戟",
+   "team": "BEAST X",
+   "team_id": "T010",
+   "games": 24,
+   "points": -157.2,
+   "avg_rank": 2.67,
+   "top": 4,
+   "last": 8,
+   "owners": [
+    "吉國"
+   ]
+  },
+  {
    "name": "鈴木 優",
    "team": "U-NEXT Pirates",
    "team_id": "T007",
@@ -503,19 +516,6 @@
    ]
   },
   {
-   "name": "下石 戟",
-   "team": "BEAST X",
-   "team_id": "T010",
-   "games": 23,
-   "points": -214.2,
-   "avg_rank": 2.74,
-   "top": 3,
-   "last": 8,
-   "owners": [
-    "吉國"
-   ]
-  },
-  {
    "name": "阿久津 翔太",
    "team": "KADOKAWAサクラナイツ",
    "team_id": "T008",
@@ -526,19 +526,6 @@
    "last": 7,
    "owners": [
     "金城"
-   ]
-  },
-  {
-   "name": "石井 一馬",
-   "team": "EARTH JETS",
-   "team_id": "T011",
-   "games": 21,
-   "points": -276.9,
-   "avg_rank": 2.81,
-   "top": 4,
-   "last": 8,
-   "owners": [
-    "松井"
    ]
   },
   {
@@ -564,6 +551,19 @@
    "top": 2,
    "last": 6,
    "owners": []
+  },
+  {
+   "name": "石井 一馬",
+   "team": "EARTH JETS",
+   "team_id": "T011",
+   "games": 22,
+   "points": -297.9,
+   "avg_rank": 2.82,
+   "top": 4,
+   "last": 8,
+   "owners": [
+    "松井"
+   ]
   },
   {
    "name": "中田 花奈",
@@ -1429,16 +1429,16 @@
   },
   {
    "date": "2026-12-24",
-   "games": 904,
+   "games": 908,
    "totals": {
     "蓮池": 969.2,
-    "吉國": 432.4,
+    "吉國": 489.4,
     "杉江": 331.1,
     "宏樹": 227.4,
     "宮下": 217.5,
     "盛輔": -81.6,
-    "渡邊": -124.9,
-    "松井": -521.6,
+    "渡邊": -119.5,
+    "松井": -542.6,
     "金城": -557.9
    }
   }
@@ -1596,11 +1596,11 @@
  },
  "schedule": {
   "total": 300,
-  "done": 227,
-  "remaining": 73,
+  "done": 228,
+  "remaining": 72,
   "teams": 10,
   "seats": 4,
   "last_date": "2027-03-02"
  },
- "updated_at": "2026-12-24 22:00"
+ "updated_at": "2026-12-24 22:45"
 }
