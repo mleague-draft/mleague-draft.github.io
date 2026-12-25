@@ -1611,11 +1611,11 @@
  },
  "schedule": {
   "total": 300,
-  "done": 230,
-  "remaining": 70,
+  "done": 231,
+  "remaining": 69,
   "teams": 10,
   "seats": 4,
   "last_date": "2027-03-02"
  },
- "updated_at": "2026-12-25 22:00"
+ "updated_at": "2026-12-25 22:15"
 }
